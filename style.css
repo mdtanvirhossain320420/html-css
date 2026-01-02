@@ -1,0 +1,9 @@
+h1{
+    color: teal;
+    font-size: 50px;
+    background: goldenrod;
+    text-align: center;
+    padding: 20px;
+    text-transform: uppercase;
+    border-radius: 20px;
+}
